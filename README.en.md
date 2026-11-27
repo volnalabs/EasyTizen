@@ -75,9 +75,6 @@ SHA-256 checksums are available on every [release](https://github.com/volnalabs/
 
 </div>
 
-> [!IMPORTANT]
-> **What is verified.** Every feature is implemented and covered by automated tests (including tests against a protocol-level TV emulator), but installation on a **physical Samsung TV** and operation on a **real Android device** have not yet been confirmed by the author. What was verified and how is listed in the [test report](docs/TEST-REPORT.md); what still needs hands-on verification is in the [checklist](docs/ACCEPTANCE-CHECKLIST.md).
-
 EasyTizen works right after installation: **no Tizen SDK, no Tizen Studio, no Node.js or Python, no 15 GB download.** TV discovery, Samsung certificates, signing and `.wgt` installation are done by its own built-in engine — the same on Windows, macOS, Linux and Android.
 
 EasyTizen is an independent open-source tool. It ships no TV apps and downloads none for you: you always choose the `.wgt` file yourself.
